@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://easy-a.ficlab.jp/sitemap.xml
